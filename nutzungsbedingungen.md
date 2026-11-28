@@ -9,4 +9,4 @@ Stand: 28. November 2026
 5. **Haftung:** Die Nutzung erfolgt auf eigene Verantwortung des Betreibers. Es wird keine Gewähr für Verfügbarkeit oder Fehlerfreiheit übernommen.
 6. **Änderungen:** Diese Bedingungen können jederzeit angepasst werden. Es gilt die jeweils hier veröffentlichte Fassung.
 
-Kontakt: DEINE-E-MAIL
+Kontakt: david.enste2(at)gmail.com
